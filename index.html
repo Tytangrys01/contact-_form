@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/images/favicon-32x32.png"
+    />
+
+    <title>Frontend Mentor | Contact form</title>
+
+    <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+    <style>
+      .attribution {
+        font-size: 11px;
+        text-align: center;
+      }
+      .attribution a {
+        color: hsl(228, 45%, 44%);
+      }
+    </style>
+    <link rel="stylesheet" href="./index.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Karla:ital,wght@0,200..800;1,200..800&family=Young+Serif&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="success-container">
+      <div class="success-wrapper">
+        <img src="./assets/images/icon-success-check.svg" alt="">
+        <h2>Message Sent!</h2>
+      </div>
+      <p>Thanks for
+    completing the form. We'll be in touch soon!</p>
+    </div>
+    <section class="contact-form">
+      <h1>Contact Us</h1>
+      <form id="myform">
+        <div class="name-wrapper">
+          <div class="name">
+            <label for="first-name">First Name</label>
+            <input type="text" class="firstname" />
+            <p class="error firstname-err"></p>
+          </div>
+          <div class="name">
+            <label for="last-name">Last Name</label>
+            <input type="text" class="lastname" />
+            <p class="error lastname-err"></p>
+          </div>
+        </div>
+        <label for="email">Email Address</label>
+        <input type="text" class="email" />
+        <p class="error email-err"></p>
+        <label for="">Query Type</label>
+        <div class="query-type">
+          <div class="query">
+            <button class="general">
+              <span
+                ><img
+                  src="./assets/images/icon-radio-selected.svg"
+                  alt="" /></span>
+                  General Enquiry
+            </button>
+            <p class="error query-err"></p>
+            </div>
+            <div class="query"> 
+            <button class="support">
+            <span
+              ><img
+                src="./assets/images/icon-radio-selected.svg"
+                alt="" /></span
+            >Support Request
+          </button>
+          </div>
+        </div>
+        <label for="message">Message</label>
+          <textarea name="" class="message"></textarea>
+          <p class="error message-err"></p>
+        <div class="consent">
+          <div>
+            <img src="./assets/images/icon-checkbox-check.svg" alt="">
+          </div>
+          <p>I consent to being contacted by the team</p>
+        </div>
+        <p class="error"></p>
+        <input type="Submit" value="Submit">
+      </form>
+    </section>
+
+    <!--First Name This field is required Last Name This field is required Email
+    Address Please enter a valid email address This field is required Query Type
+    General Enquiry Support Request Please select a query type Message This
+    field is required I consent to being contacted by the team To submit this
+    form, please consent to being contacted Submit Message Sent! Thanks for
+    completing the form. We'll be in touch soon!-->
+
+    <div class="attribution">
+      Challenge by
+      <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>.
+      Coded by <a href="#">Your Name Here</a>.
+    </div>
+
+    <script src="./index.js"></script>
+  </body>
+</html>
